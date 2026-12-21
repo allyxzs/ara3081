@@ -1,0 +1,12 @@
+# ARA 3081 — Storyteller · Floating Castles
+node_modules/
+*.log
+npm-debug.log*
+.env
+.env.local
+.DS_Store
+.idea/
+.vscode/
+*.swp
+dist/
+coverage/
